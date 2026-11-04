@@ -5,4 +5,4 @@ namespace: sealed-secrets
 
 resources:
 - ../../base
-- https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.40.0/controller.yaml
+- https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.41.2/controller.yaml
